@@ -1,0 +1,115 @@
+1
+00:00:03,203 --> 00:00:06,445
+At year-end, every lighthouse along this winter coast
+
+2
+00:00:06,445 --> 00:00:09,443
+marks a community event from January to December.
+
+3
+00:00:09,893 --> 00:00:14,544
+Tower height shows attendance, beam brightness shows newcomers,
+
+4
+00:00:14,544 --> 00:00:17,423
+and quiet July rests under coastal fog.
+
+5
+00:00:17,873 --> 00:00:20,916
+Sight-lines link sessions that shared attendees, so
+
+6
+00:00:20,916 --> 00:00:23,183
+retention appears as a chain of light.
+
+7
+00:00:24,407 --> 00:00:28,430
+Switching to the Format lens highlights in-person, online,
+
+8
+00:00:28,430 --> 00:00:32,037
+and hybrid sessions alongside high no-show warnings.
+
+9
+00:00:32,487 --> 00:00:36,321
+The Points lens scales offshore contributor buoys by weighted
+
+10
+00:00:36,321 --> 00:00:39,967
+points, leaving unnamed members as anonymous grey markers.
+
+11
+00:00:40,777 --> 00:00:44,359
+The Today panel surfaces the events that need attention first,
+
+12
+00:00:44,359 --> 00:00:48,057
+like sessions whose no-show rate jumped above the format median.
+
+13
+00:00:48,507 --> 00:00:51,969
+Selecting an alert focuses that lighthouse and opens
+
+14
+00:00:51,969 --> 00:00:55,697
+its attendance, newcomer share, and suggested venue cap.
+
+15
+00:00:56,507 --> 00:01:02,797
+Keepers can switch between Keeper, Organiser, and Viewer perspectives right on the stage.
+
+16
+00:01:03,857 --> 00:01:08,213
+In the Lamp room, organisers log events and immediately see
+
+17
+00:01:08,213 --> 00:01:12,717
+a suggested registration cap derived from each format median.
+
+18
+00:01:13,167 --> 00:01:18,197
+Overbooking is automatically capped at one-point-two-five times venue capacity.
+
+19
+00:01:19,003 --> 00:01:23,476
+In Buoys, contribution points decay by zero-point-eight per repeat
+
+20
+00:01:23,476 --> 00:01:26,323
+in a month, exposing a bus factor of four.
+
+21
+00:01:26,773 --> 00:01:30,439
+Contributors without explicit consent are never named anywhere
+
+22
+00:01:30,439 --> 00:01:32,923
+in the app—they always appear as a member.
+
+23
+00:01:33,729 --> 00:01:38,278
+In Keeper’s chest, the year’s highlights must span all four quarters,
+
+24
+00:01:38,278 --> 00:01:42,629
+stay under forty percent per kind, and only name consented people.
+
+25
+00:01:43,079 --> 00:01:46,629
+Once sealed, every caption is hidden behind a soft lock
+
+26
+00:01:46,629 --> 00:01:50,179
+until next year’s open date and items become read-only.
+
+27
+00:01:50,988 --> 00:01:55,257
+Finally, the Chart room prints the annual summary, marking cohorts under
+
+28
+00:01:55,257 --> 00:01:58,458
+five as too small and merging small groups into other.
+
+29
+00:01:58,908 --> 00:02:03,988
+Coast Lights gives user groups an honest year-in-review built on Microsoft Fabric.
